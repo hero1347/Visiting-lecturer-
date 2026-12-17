@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modal Prompt AI, Jadi Website Belajar</title>
+  <meta name="description" content="Bikin media pembelajaran interaktif untuk kelas MI/SD cukup dengan prompt, lalu terbitkan lewat GitHub Pages atau Google Sites.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Bilah atas -->
+  <header class="topbar">
+    <div class="brand">PROGRAM<small>VISITING LECTURER</small></div>
+    <div class="tools">
+      <button class="tool" id="btnNotes" title="Tampilkan catatan (N)" aria-label="Catatan pembicara">📝</button>
+      <button class="tool" id="btnFull" title="Layar penuh (F)" aria-label="Layar penuh">⛶</button>
+    </div>
+  </header>
+  <div class="progress"><span id="bar"></span></div>
+
+  <main class="stage" id="stage">
+
+    <!-- 1. COVER -->
+    <section class="slide cover" data-title="Cover">
+      <div class="wrap">
+        <div class="logos">
+          <img src="assets/logo-1.png" alt="Logo UIN Sulthan Thaha Saifuddin Jambi">
+          <img src="assets/logo-2.png" alt="Logo UIN Mahmud Yunus Batusangkar">
+        </div>
+        <p class="inst"><b>PROGRAM VISITING LECTURER</b>UNIVERSITAS ISLAM NEGERI SULTHAN THAHA SAIFUDDIN JAMBI KE UNIVERSITAS ISLAM NEGERI MAHMUD YUNUS BATUSANGKAR</p>
+        <span class="badge">Gaya Santai &amp; Kekinian</span>
+        <h1>Modal Prompt AI,<br><span class="hl">Jadi Website Belajar</span></h1>
+        <p class="lead">Bikin media pembelajaran interaktif untuk kelas MI/SD, cukup dengan prompt, lalu terbitkan lewat GitHub Pages atau Google Sites</p>
+        <div class="icons" aria-hidden="true"><span>💻</span><span>🤖</span><span>🌐</span></div>
+        <p class="speaker">Heroza Firdaus, M.Pd.<small>Visiting Lecturer</small></p>
+        <div class="cta-row"><button class="btn" data-go="next">Mulai ▶</button></div>
+      </div>
+      <aside class="notes wrap">Salam pembuka dan perkenalan singkat (±1 menit). Sampaikan tujuan sesi: dalam 30 menit mahasiswa PGMI akan tahu cara mengubah prompt AI menjadi website media belajar yang bisa dibagikan lewat satu link. Tekankan: tidak perlu bisa coding.</aside>
+    </section>
+
+    <!-- 2. MENTI -->
+    <section class="slide menti" data-title="Menti">
+      <div class="wrap">
+        <div class="logos">
+          <img src="assets/logo-1.png" alt="" aria-hidden="true">
+          <img src="assets/logo-2.png" alt="" aria-hidden="true">
+        </div>
+        <h2>MEDIA APA YANG SERING ANDA PAKAI GURU MI?</h2>
+        <div class="qrbox">
+          <img src="assets/qr-menti.png" alt="QR code menti.com">
+          <div>
+            <p class="sub">Scan QR code, lalu masukkan kode:</p>
+            <span class="code">44469942</span>
+          </div>
+        </div>
+      </div>
+      <aside class="notes wrap">Gunakan slide ini sebagai pemanasan: minta mahasiswa memindai QR code dan menjawab pertanyaan di menti.com. Lanjutkan ke pembukaan setelah jawaban terkumpul.</aside>
+    </section>
+
+    <!-- 3. PEMBUKA -->
+    <section class="slide" data-title="Pembuka">
+      <div class="wrap">
+        <span class="pill">Bagian 1 — Pembuka</span>
+        <h2>Media Belajar Juga Butuh <em>Upgrade</em></h2>
+        <p class="sub">Siswa kita digital native, media ajarnya jangan sampai tertinggal</p>
+        <div class="grid g3">
+          <article class="card c-blue"><div class="ico">🧒</div><h3>Siswa Gen Alpha</h3><p>Akrab dengan layar, visual, dan interaksi cepat. Slide penuh teks saja sering kurang menarik perhatian mereka.</p></article>
+          <article class="card c-coral"><div class="ico">⏳</div><h3>Waktu Guru Terbatas</h3><p>Membuat media interaktif dari nol butuh keterampilan coding dan waktu berjam-jam. Padahal tugas guru sudah menumpuk.</p></article>
+          <article class="card c-green"><div class="ico">🤖</div><h3>AI Jadi Jalan Pintas</h3><p>Cukup menulis prompt, AI yang menuliskan kodenya. Kita tinggal menyimpan, menerbitkan, lalu membagikan link-nya.</p></article>
+        </div>
+        <div class="banner"><span>Guru tidak harus jadi programmer, cukup jago <b>bertanya</b> kepada AI.</span></div>
+      </div>
+      <aside class="notes wrap">Buka dengan pertanyaan ke mahasiswa: 'Siapa yang pernah bikin media ajar tapi capek di desainnya?' Hubungkan dengan tantangan PGMI: calon guru MI perlu media yang menarik, tetapi waktu dan keterampilan teknis terbatas. AI adalah jalan pintas yang bisa dimanfaatkan secara bijak. (±2 menit)</aside>
+    </section>
+
+    <!-- 4. AGENDA -->
+    <section class="slide agenda" data-title="Agenda">
+      <div class="wrap">
+        <span class="pill">Bagian 1 — Pembuka</span>
+        <h2>Apa saja yang akan kita lalui <em>bersama hari ini?</em></h2>
+        <p class="sub">Total 30 menit</p>
+        <div class="grid g3">
+          <article class="card c-teal"><div class="min">3'</div><div><h3>Pembuka</h3><p>Kenapa media belajar perlu upgrade</p></div></article>
+          <article class="card c-blue"><div class="min">7'</div><div><h3>Konsep Prompt</h3><p>Alur dan rumus prompt R-T-K-F</p></div></article>
+          <article class="card c-purple"><div class="min">5'</div><div><h3>Pilih “Rumah” Web</h3><p>GitHub Pages atau Google Sites</p></div></article>
+          <article class="card c-coral"><div class="min">8'</div><div><h3>Live Demo</h3><p>Dari prompt sampai link bisa dibuka</p></div></article>
+          <article class="card c-green"><div class="min">4'</div><div><h3>Ide dan Etika</h3><p>Contoh media dan batasan pakai AI</p></div></article>
+          <article class="card c-yellow"><div class="min">3'</div><div><h3>Tantangan dan Tanya Jawab</h3><p>Rancang prompt-mu sendiri</p></div></article>
+        </div>
+        <div class="banner"><span>Target akhir sesi: satu <b>link website belajar</b> yang bisa dibuka di HP siswa.</span></div>
+      </div>
+      <aside class="notes wrap">Jelaskan alur 30 menit secara ringkas. Total waktu: 3 + 7 + 5 + 8 + 4 + 3 = 30 menit. Sampaikan bahwa bagian terbesar adalah live demo, jadi mahasiswa bisa mengikuti sambil membuka laptop atau HP.</aside>
+    </section>
+
+    <!-- 5. DARI PROMPT KE WEBSITE -->
+    <section class="slide" data-title="Konsep">
+      <div class="wrap">
+        <span class="pill">Bagian 2 — Konsep Dasar</span>
+        <h2>Dari Prompt ke <em>Website Belajar</em></h2>
+        <p class="sub">Empat langkah sederhana, tanpa perlu menulis kode sendiri</p>
+        <div class="grid g4">
+          <article class="card c-teal"><span class="num">1</span><div class="ico">✏️</div><h3>Tulis Prompt</h3><p>Jelaskan media yang kamu mau: materi, kelas, dan fitur.</p></article>
+          <article class="card c-purple"><span class="num">2</span><div class="ico">🤖</div><h3>AI Menulis Kode</h3><p>AI menghasilkan satu file HTML lengkap dengan tampilan dan interaksinya.</p></article>
+          <article class="card c-coral"><span class="num">3</span><div class="ico">📄</div><h3>Simpan File</h3><p>Salin kode, simpan dengan nama <code>index.html</code> di laptop atau HP.</p></article>
+          <article class="card c-green"><span class="num">4</span><div class="ico">🚀</div><h3>Publikasikan</h3><p>Unggah ke GitHub Pages atau Google Sites, lalu bagikan link-nya.</p></article>
+        </div>
+        <div class="banner"><span>Hasil akhirnya hanya satu file <b>index.html</b>: ringan, gratis, dan bisa dibuka di HP.</span></div>
+      </div>
+      <aside class="notes wrap">Tunjukkan gambaran besar dulu sebelum masuk detail. Penekanan: seluruh proses hanya menghasilkan satu file. Kalau mahasiswa paham alur ini, sisanya tinggal latihan. (±2 menit)</aside>
+    </section>
+
+    <!-- 6. RUMUS RTKF -->
+    <section class="slide" data-title="R-T-K-F">
+      <div class="wrap">
+        <span class="pill">Bagian 2 — Konsep Dasar</span>
+        <h2>Rumus Prompt: <em>R-T-K-F</em></h2>
+        <p class="sub">Empat unsur agar jawaban AI tepat sasaran</p>
+        <div class="rtkf">
+          <div class="letters">
+            <div class="letter"><div class="big" style="background:var(--teal)">R</div><div><h3>Role (Peran)</h3><q>“Kamu adalah web developer sekaligus guru MI.”</q></div></div>
+            <div class="letter"><div class="big" style="background:var(--purple)">T</div><div><h3>Tugas</h3><q>“Buatkan kuis interaktif 10 soal pilihan ganda.”</q></div></div>
+            <div class="letter"><div class="big" style="background:var(--coral)">K</div><div><h3>Konteks</h3><q>“Kelas 4 MI, IPAS: siklus air, bahasa sederhana.”</q></div></div>
+            <div class="letter"><div class="big" style="background:var(--green)">F</div><div><h3>Format</h3><q>“Satu file HTML, CSS dan JS di dalamnya, ramah HP.”</q></div></div>
+          </div>
+          <div class="core"><span>🎯 Inti Pesan</span>Prompt yang <b>jelas</b> dan <b>spesifik</b> menghasilkan website yang siap dipakai.</div>
+        </div>
+        <div class="banner"><span>Ingat singkatannya: <b>Peran, Tugas, Konteks, Format.</b> Makin lengkap, makin sedikit revisi.</span></div>
+      </div>
+      <aside class="notes wrap">Jelaskan keempat unsur dengan contoh. Role membuat AI 'masuk karakter'. Tugas menjelaskan hasil akhir. Konteks mengikat ke kelas, mapel, dan bahasa. Format memastikan output berupa satu file HTML yang langsung bisa dipakai. (±3 menit)</aside>
+    </section>
+
+    <!-- 7. CONTOH PROMPT -->
+    <section class="slide" data-title="Contoh Prompt">
+      <div class="wrap">
+        <span class="pill">Bagian 2 — Konsep Dasar</span>
+        <h2>Contoh Prompt <em>Siap Pakai</em></h2>
+        <p class="sub">Salin, ganti materinya, lalu jalankan di AI favoritmu</p>
+        <div class="promptgrid">
+          <div class="promptbox">
+            <h4>✍️ PROMPT</h4>
+            <p id="promptText1">Kamu adalah web developer sekaligus guru MI.<br><br>Buatkan kuis interaktif tentang siklus air untuk siswa kelas 4 MI.<br><br>Ketentuan: 10 soal pilihan ganda, skor otomatis, warna ceria, tombol besar, ramah HP, dan ada umpan balik tiap jawaban.<br><br>Tulis dalam satu file HTML (CSS dan JavaScript di dalamnya).</p>
+            <button class="btn small ghost" data-copy="promptText1">📋 Salin prompt</button>
+          </div>
+          <div class="browser">
+            <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">namaanda.github.io/kuis-siklus-air</span></div>
+            <div class="quiz" id="quiz">
+              <h4>Kuis Siklus Air</h4>
+              <p class="q">Soal 1 dari 10: Air laut berubah menjadi uap karena…</p>
+              <button class="opt" data-correct="true">A. Pemanasan sinar matahari</button>
+              <button class="opt">B. Hembusan angin malam</button>
+              <button class="opt">C. Gerakan ikan di laut</button>
+              <p class="feedback" id="quizFb">Coba klik salah satu jawaban 👆</p>
+            </div>
+          </div>
+        </div>
+        <div class="banner"><span>Ganti <b>materi dan kelas</b> saja, prompt yang sama bisa dipakai untuk semua mata pelajaran.</span></div>
+      </div>
+      <aside class="notes wrap">Tampilkan prompt ini dan tunjukkan bahwa semua unsur R-T-K-F ada di dalamnya. Gambar di kanan adalah ilustrasi hasil yang akan dibuat AI. Hasil asli bisa berbeda tampilannya, dan itu normal. Dorong mahasiswa untuk mengganti materi sesuai mapel yang mereka ampu. (±2 menit)</aside>
+    </section>
+
+    <!-- 8. PILIH PLATFORM -->
+    <section class="slide" data-title="Platform">
+      <div class="wrap">
+        <span class="pill">Bagian 3 — Pilih Platform</span>
+        <h2>Pilih “Rumah” <em>Website-mu</em></h2>
+        <p class="sub">Dua opsi gratis untuk menerbitkan media belajar</p>
+        <div class="versus">
+          <div class="plat gh">
+            <header>🐙 GitHub Pages</header>
+            <dl>
+              <dt>Cocok untuk</dt><dd>Yang ingin kontrol penuh atas kode</dd>
+              <dt>Cara pasang</dt><dd>Unggah file index.html ke repository</dd>
+              <dt>Alamat web</dt><dd>namaanda.github.io/nama-repo</dd>
+              <dt>Syarat</dt><dd>Akun GitHub (gratis)</dd>
+            </dl>
+          </div>
+          <div class="vs">VS</div>
+          <div class="plat gs">
+            <header>🟦 Google Sites</header>
+            <dl>
+              <dt>Cocok untuk</dt><dd>Pemula yang suka drag and drop</dd>
+              <dt>Cara pasang</dt><dd>Tempel kode lewat menu Sisipkan, Sematkan</dd>
+              <dt>Alamat web</dt><dd>sites.google.com/view/nama-situs</dd>
+              <dt>Syarat</dt><dd>Akun Google (gratis)</dd>
+            </dl>
+          </div>
+        </div>
+        <div class="banner"><span>Pemula? Mulai dari <b>Google Sites</b>. Ingin fleksibel? Naik kelas ke <b>GitHub Pages</b>.</span></div>
+      </div>
+      <aside class="notes wrap">Bandingkan keduanya secara santai. Tidak ada yang paling benar: Google Sites lebih mudah untuk pemula, GitHub Pages lebih fleksibel dan alamatnya lebih rapi. Dalam demo nanti kita lihat keduanya. Pastikan mahasiswa sudah punya akun Google atau GitHub. (±2 menit)</aside>
+    </section>
+
+    <!-- 9. JALUR A -->
+    <section class="slide" data-title="GitHub Pages">
+      <div class="wrap">
+        <span class="pill">Bagian 3 — Pilih Platform</span>
+        <h2>Jalur A: <em>GitHub Pages</em></h2>
+        <p class="sub">Lima langkah dari file HTML menjadi link website</p>
+        <div class="steps-layout">
+          <ol class="steps">
+            <li><span class="n">1</span><div><b>Masuk ke github.com</b><span>Daftar akun gratis atau login jika sudah punya</span></div></li>
+            <li><span class="n">2</span><div><b>Buat repository baru</b><span>Tombol New, beri nama (misal kuis-siklus-air), pilih Public</span></div></li>
+            <li><span class="n">3</span><div><b>Unggah file index.html</b><span>Add file, Upload files, lalu klik Commit changes</span></div></li>
+            <li><span class="n">4</span><div><b>Aktifkan Pages</b><span>Settings, Pages, Deploy from a branch, main, Save</span></div></li>
+            <li><span class="n">5</span><div><b>Buka link-nya</b><span>Tunggu 1 sampai 2 menit, link muncul di halaman Pages</span></div></li>
+          </ol>
+          <aside class="tips">
+            <span>💡 Tips Penting</span>
+            <ul>
+              <li>Nama file wajib <b>index.html</b></li>
+              <li>Repository harus Public untuk paket gratis</li>
+              <li>Mau mengubah isi? Unggah ulang file yang sama</li>
+              <li>Link berbentuk namaanda.github.io/nama-repo</li>
+            </ul>
+          </aside>
+        </div>
+        <div class="banner"><span>GitHub Pages cocok untuk media yang akan kamu <b>perbarui terus</b> sepanjang semester.</span></div>
+      </div>
+      <aside class="notes wrap">Jalankan langkah ini sebagai ringkasan, detailnya diperlihatkan di live demo. Sebutkan dua kesalahan paling umum: nama file bukan index.html, dan lupa mengaktifkan Pages di Settings. Menu GitHub dapat berubah tampilannya, jadi sampaikan inti langkahnya. (±2 menit)</aside>
+    </section>
+
+    <!-- 10. JALUR B -->
+    <section class="slide" data-title="Google Sites">
+      <div class="wrap">
+        <span class="pill">Bagian 3 — Pilih Platform</span>
+        <h2>Jalur B: <em>Google Sites</em></h2>
+        <p class="sub">Tanpa repository, cukup tempel kode ke halaman situs</p>
+        <div class="steps-layout">
+          <ol class="steps">
+            <li><span class="n">1</span><div><b>Buka sites.google.com</b><span>Pilih template Kosong (Blank) dengan akun Google</span></div></li>
+            <li><span class="n">2</span><div><b>Beri judul situs</b><span>Tulis judul situs dan nama halaman di bagian atas</span></div></li>
+            <li><span class="n">3</span><div><b>Sisipkan, Sematkan</b><span>Menu Sisipkan (Insert), pilih Sematkan (Embed), tab kode sematan</span></div></li>
+            <li><span class="n">4</span><div><b>Tempel kode HTML</b><span>Paste kode dari AI, klik Berikutnya, lalu Sisipkan</span></div></li>
+            <li><span class="n">5</span><div><b>Publikasikan</b><span>Tombol Publikasikan, tentukan alamat, bagikan link</span></div></li>
+          </ol>
+          <aside class="tips">
+            <span>💡 Tips Penting</span>
+            <ul>
+              <li>Tarik kotak sematan agar ukurannya pas</li>
+              <li>Cek tampilan Preview di mode HP</li>
+              <li>Atur siapa yang boleh melihat situsmu</li>
+              <li>Satu situs bisa memuat banyak halaman media</li>
+            </ul>
+          </aside>
+        </div>
+        <div class="banner"><span>Google Sites pas untuk membuat satu <b>portal</b> berisi banyak media belajar kelasmu.</span></div>
+      </div>
+      <aside class="notes wrap">Tekankan kelebihannya: tidak perlu membuat repository dan semua dilakukan lewat tampilan visual. Satu situs bisa memuat banyak halaman, misalnya satu halaman per bab atau per mapel. Nama menu dapat sedikit berbeda tergantung bahasa akun. (±2 menit)</aside>
+    </section>
+
+    <!-- 11. IDE MEDIA -->
+    <section class="slide" data-title="Ide Media">
+      <div class="wrap">
+        <span class="pill">Bagian 4 — Praktik</span>
+        <h2>Ide Media untuk <em>Kelas MI/SD</em></h2>
+        <p class="sub">Enam contoh yang bisa langsung kamu coba minggu ini</p>
+        <div class="grid g3">
+          <article class="card c-teal"><div class="ico">🎯</div><h3>Kuis Interaktif</h3><p>Skor otomatis untuk IPAS, Matematika, atau Fikih.</p></article>
+          <article class="card c-blue"><div class="ico">🃏</div><h3>Flashcard</h3><p>Huruf hijaiyah, doa harian, dan kosakata Bahasa Arab.</p></article>
+          <article class="card c-coral"><div class="ico">🎮</div><h3>Game Edukasi</h3><p>Tebak gambar, memasangkan, dan tantangan hitung.</p></article>
+          <article class="card c-green"><div class="ico">📖</div><h3>Cerita Interaktif</h3><p>Kisah teladan dengan pilihan jalan cerita.</p></article>
+          <article class="card c-purple"><div class="ico">🕸️</div><h3>Peta Konsep</h3><p>Klik tiap simpul untuk membuka penjelasan.</p></article>
+          <article class="card c-yellow"><div class="ico">📝</div><h3>LKPD Digital</h3><p>Lembar kerja yang diisi siswa langsung di HP.</p></article>
+        </div>
+        <div class="banner"><span>Satu prompt, satu media. Mulai dari yang <b>paling kamu butuhkan</b> di kelas PPL atau mengajar.</span></div>
+      </div>
+      <aside class="notes wrap">Ajak mahasiswa memilih satu ide yang paling dekat dengan mata pelajaran mereka. Untuk konteks PGMI, contoh yang cepat berdampak: flashcard hijaiyah, kuis fikih, dan game hitung dasar. (±1 menit)</aside>
+    </section>
+
+    <!-- 12. LIVE DEMO -->
+    <section class="slide" data-title="Live Demo">
+      <div class="wrap">
+        <span class="pill">Bagian 4 — Praktik</span>
+        <h2>Live Demo: <em>Prompt sampai Link</em></h2>
+        <p class="sub">Delapan menit, kita buat bersama dari awal (klik langkah untuk menandai selesai)</p>
+        <div class="demo">
+          <div class="playcard"><div class="play">▶</div><b>LIVE DEMO</b><small>Ikuti dari laptop atau HP-mu</small></div>
+          <ul class="timeline" id="timeline">
+            <li><span class="t">0–2 mnt</span><div><b>Tulis prompt di AI</b><span>Tempel prompt R-T-K-F, lihat kode muncul</span></div></li>
+            <li><span class="t">2–4 mnt</span><div><b>Simpan sebagai index.html</b><span>Salin kode, tempel ke Notepad atau editor, simpan</span></div></li>
+            <li><span class="t">4–6 mnt</span><div><b>Terbitkan</b><span>Unggah ke GitHub Pages atau sematkan di Google Sites</span></div></li>
+            <li><span class="t">6–8 mnt</span><div><b>Buka di HP</b><span>Scan atau ketik link, uji satu kali, lalu bagikan</span></div></li>
+          </ul>
+        </div>
+        <div class="banner"><span>Kalau error di tengah jalan, tinggal minta AI: <b>“Perbaiki kode ini”</b> lalu tempel pesan errornya.</span></div>
+      </div>
+      <aside class="notes wrap">Ini bagian inti (8 menit). Siapkan dua tab: AI chat dan GitHub atau Google Sites. Kalau koneksi tidak stabil, siapkan file index.html hasil jadi sebagai cadangan. Tunjukkan juga cara meminta revisi, misalnya 'ganti warna jadi hijau dan tambah tombol ulangi kuis'.</aside>
+    </section>
+
+    <!-- 13. ETIKA -->
+    <section class="slide dd" data-title="Etika">
+      <div class="wrap">
+        <span class="pill">Bagian 5 — Etika</span>
+        <h2>Pakai AI dengan <em>Bijak</em></h2>
+        <p class="sub">Guru tetap menjadi kurator dan penanggung jawab isi</p>
+        <div class="grid g2">
+          <article class="card do">
+            <header>✅ Lakukan</header>
+            <ul>
+              <li>Cek ulang akurasi materi, terutama konten keagamaan</li>
+              <li>Uji di HP sebelum dibagikan ke siswa</li>
+              <li>Gunakan gambar dan sumber yang bebas hak cipta</li>
+              <li>Minta AI menyesuaikan bahasa dengan usia siswa</li>
+            </ul>
+          </article>
+          <article class="card dont">
+            <header>🚫 Hindari</header>
+            <ul>
+              <li>Memasukkan data pribadi siswa ke dalam prompt</li>
+              <li>Menyalin hasil AI mentah tanpa membacanya</li>
+              <li>Menaruh password atau kunci API di dalam kode</li>
+              <li>Menyerahkan peran mendidik sepenuhnya ke AI</li>
+            </ul>
+          </article>
+        </div>
+        <div class="banner"><span>AI membantu menyusun, <b>gurulah</b> yang memastikan isinya benar dan bermakna.</span></div>
+      </div>
+      <aside class="notes wrap">Bagian ini penting bagi calon guru. Tekankan tiga hal: akurasi isi (khususnya materi keagamaan harus diperiksa dan dirujuk ke sumber yang sahih), privasi siswa, dan hak cipta aset. AI adalah asisten, bukan pengganti guru. (±2 menit)</aside>
+    </section>
+
+    <!-- 14. TANTANGAN -->
+    <section class="slide" data-title="Tantangan">
+      <div class="wrap">
+        <span class="pill">Bagian 6 — Penutup</span>
+        <h2>Tantangan Mini: <em>Rancang Prompt-mu</em></h2>
+        <p class="sub">Isi bagian yang kosong, lalu coba di rumah</p>
+        <div class="challenge">
+          <ol class="steps">
+            <li><span class="n">1</span><div><b>Tentukan kelas dan materi</b><span>Pilih satu topik yang sedang kamu ajarkan</span></div></li>
+            <li><span class="n">2</span><div><b>Pilih jenis media</b><span>Kuis, flashcard, game, atau peta konsep</span></div></li>
+            <li><span class="n">3</span><div><b>Tulis dan uji prompt</b><span>Revisi sampai tampilannya pas</span></div></li>
+          </ol>
+          <div class="promptbox">
+            <h4>📋 TEMPLATE PROMPT</h4>
+            <p id="promptText2">Kamu adalah [peran]. Buatkan [jenis media] untuk siswa kelas [kelas] MI, materi [topik]. Fiturnya: [fitur]. Tulis dalam satu file HTML yang ramah HP.</p>
+            <button class="btn small ghost" data-copy="promptText2">📋 Salin template</button>
+          </div>
+        </div>
+        <div class="banner"><span>Mulai kecil: <b>satu materi, satu media, satu link.</b> Bagikan hasilnya ke teman sekelas.</span></div>
+      </div>
+      <aside class="notes wrap">Beri waktu sekitar 1 menit untuk mahasiswa membaca template, lalu minta 1 sampai 2 orang menyebutkan rencana media mereka. Anjurkan untuk mencoba setelah sesi dan membagikan link hasilnya di grup kelas.</aside>
+    </section>
+
+    <!-- 15. TERIMA KASIH -->
+    <section class="slide thanks" data-title="Terima Kasih">
+      <div class="wrap">
+        <div class="logos">
+          <img src="assets/logo-1.png" alt="" aria-hidden="true">
+          <img src="assets/logo-2.png" alt="" aria-hidden="true">
+        </div>
+        <h1>Terima Kasih!</h1>
+        <h2>Selamat Berkarya &amp; Berinovasi</h2>
+        <p class="sub">Prompt yang jelas, platform yang tepat, dan guru yang tetap menjadi kurator</p>
+        <div class="recap">
+          <article class="card c-teal"><div class="ico">✍️</div><h3>Prompt jelas</h3></article>
+          <article class="card c-purple"><div class="ico">🏠</div><h3>Pilih platform</h3></article>
+          <article class="card c-green"><div class="ico">🎓</div><h3>Guru kurator</h3></article>
+        </div>
+        <p class="speaker">Heroza Firdaus, M.Pd.<small>Visiting Lecturer · Sesi Tanya Jawab</small></p>
+        <div class="cta-row"><button class="btn" data-go="first">↺ Ulang dari awal</button></div>
+      </div>
+      <aside class="notes wrap">Rangkum tiga pesan utama: prompt yang jelas, pilih platform yang sesuai, dan guru tetap kurator. Buka sesi tanya jawab (±2 menit). Ajak mahasiswa mencoba dan membagikan link hasil karyanya.</aside>
+    </section>
+
+  </main>
+
+  <!-- Navigasi bawah -->
+  <nav class="nav" aria-label="Navigasi slide">
+    <button class="arrow" id="prev" aria-label="Sebelumnya">‹</button>
+    <div class="dots" id="dots"></div>
+    <span class="counter" id="counter">1 / 15</span>
+    <button class="arrow" id="next" aria-label="Berikutnya">›</button>
+  </nav>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
